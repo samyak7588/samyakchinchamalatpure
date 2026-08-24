@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on improving my programming fundamentals and building beginner C/C++ projects<br><br>💻 I’m looking to collaborate on beginner-friendly coding projects and open-source learning projects<br><br>🤝 I’m looking for help with data structures, problem solving, and improving my coding skills<br><br>🌱 I’m currently learning C, C++, Git, and GitHub<br><br>💬 Ask me about C basics, beginner programming, and my journey as an engineering student<br><br>⚡ Fun fact: I enjoy coding, working out at the gym, and constantly trying to improve myself
+🔭 I’m currently working on improving my programming fundamentals and building beginner C/C++/Python projects<br><br>💻 I’m looking to collaborate on beginner-friendly coding projects and open-source learning projects<br><br>🤝 I’m looking for help with data structures, problem solving, and improving my coding skills<br><br>🌱 I’m currently learning C, C++, Python, Git, and GitHub<br><br>💬 Ask me about C basics, beginner programming, and my journey as an engineering student<br><br>
 
 
 ## 🌐 Socials:
